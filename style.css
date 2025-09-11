@@ -18,6 +18,25 @@ p {
 }
 
 
+.header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url('img/IMG20220822144606.jpg');
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 1, 4rem 7%;
+}
+
+.header .index {
+    justify-content: center;
+    display: grid;
+    padding-left: 1.4rem 7%;
+    max-width: 80rem;
+    margin-left: 18%;
+    text-align: center;
+}
 .navbar {
     background-color: rgb(193, 18, 18);
     color: white;
@@ -166,16 +185,4 @@ footer {
 footer p {
     color: #ffffff;
 
-}
-.index {
-    background-image: url("IMG20220822144606.jpg");
-    background-size: cover;      /* Biar gambar memenuhi seluruh header */
-    background-position: center; /* Fokus di tengah */
-    height: 100vh;               /* Tinggi layar penuh */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;     /* Teks ditengah vertikal */
-    align-items: center;         /* Teks ditengah horizontal */
-    color: white;                /* Biar teks kelihatan */
-    text-align: center;
 }
