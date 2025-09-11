@@ -165,4 +165,17 @@ footer {
 
 footer p {
     color: #ffffff;
+
+}
+.index {
+    background-image: url("IMG20220822144606.jpg");
+    background-size: cover;      /* Biar gambar memenuhi seluruh header */
+    background-position: center; /* Fokus di tengah */
+    height: 100vh;               /* Tinggi layar penuh */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;     /* Teks ditengah vertikal */
+    align-items: center;         /* Teks ditengah horizontal */
+    color: white;                /* Biar teks kelihatan */
+    text-align: center;
 }
